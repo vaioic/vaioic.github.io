@@ -7,17 +7,17 @@
 2. Download the appropriate installer for your platform. For your convenience, the
    v0.7.0 links are provided here:
 
+   ```{tab} macOS
+   We recommend installing the Intel version of QuPath as it has better compatibility with the Zeiss CZI-files. Download the ``.pkg`` file:
+
+   * [QuPath-v0.7.0-Mac-x64](https://github.com/qupath/qupath/releases/download/v0.7.0/QuPath-v0.7.0-Mac-x64.pkg)
+   ```
+
    ```{tab} Windows
    Download the ``.msi`` file:
 
    * [QuPath-v0.7.0-Windows.msi](https://github.com/qupath/qupath/releases/download/v0.7.0/QuPath-v0.7.0-Windows.msi)
 
-   ```
-
-   ```{tab} macOS
-   We recommend installing the Intel version of QuPath as it has better compatibility with the Zeiss CZI-files. Download the ``.pkg`` file:
-
-   * [QuPath-v0.7.0-Mac-x64](https://github.com/qupath/qupath/releases/download/v0.7.0/QuPath-v0.7.0-Mac-x64.pkg)
    ```
 
    ```{tab} Linux
@@ -27,13 +27,6 @@
    ```
 
 ## Installation
-
-```{tab} Windows
-1. Run the downloaded `.msi` file.
-2. Follow the setup wizard prompts.
-3. Keep the default installation directory unless restricted by system admin policies.
-4. Finish installation and launch **QuPath** from your Start Menu.
-```
 
 ```{tab} macOS
 1. Open the downloaded installer. You will see a warning saying that the file cannot be opened (see image below). **DO NOT CLICK ON THE BLUE BUTTON**. Click on **Done**.
@@ -50,7 +43,7 @@
 
    ![QuPath Installation Step 5](/_images/qupath/qupath_install_step_5.png)
 
-5. The installation wizard should appear. Click through the wizard to install QuPath.
+5. The installation wizard should appear. Follow the installer prompts to finish installing QuPath.
 
    ![QuPath Installation Step 6](/_images/qupath/qupath_install_step_6.png)
 
@@ -61,6 +54,25 @@
 6. Launch QuPath by searching for it using Finder (Cmd + Spacebar)
 
    ![QuPath Installation Step 9](/_images/qupath/qupath_install_step_9.png)
+```
+
+```{tab} Windows
+1. Run the downloaded `.msi` file.
+  
+   ![QuPath Installation Step 1](/_images/qupath/qupath_windows_install_step1.png)
+
+2. Follow the wizard prompts. We recommend keeping the default installation directory unless restricted by system admin policies.
+
+   ![QuPath Installation Step 2](/_images/qupath/qupath_windows_install_step2.png)
+
+3. Finish installation.
+
+   ![QuPath Installation Step 3](/_images/qupath/qupath_windows_install_step3.png)
+
+4. Launch **QuPath** from your Start Menu.
+
+   ![QuPath Installation Step 3](/_images/qupath/qupath_windows_install_step4.png)
+
 ```
 
 `````{tab} Linux
@@ -88,6 +100,8 @@ appearing each time:
    ![QuPath auto-accept popup](/_images/qupath/qupath_install_step_10.png)
 
 2. In the second popup, uncheck the box that says **Show this on startup** (bottom left)
+
+   ![QuPath auto-accept popup](/_images/qupath/qupath_install_step_11.png)
 
 3. Finally, uncheck the box that says **Remind me next time**.
    

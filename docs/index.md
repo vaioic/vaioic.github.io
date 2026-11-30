@@ -5,7 +5,7 @@ html_theme.show_prev_next: false
 
 # VAI Optical Imaging Core Knowledge Base
 
-Welcome to the central educational portal for the Van Andel Institute [Optical Imaging Core](https://opticalimaging.vai.org).
+Welcome to the central educational portal for the Van Andel Institute [Optical Imaging Core](https://opticalimaging.vai.org)!
 
 ## Guides & Tutorials
 
@@ -17,7 +17,7 @@ This site is currently under construction, but here are some of the things we ho
 
 ### Currently available
 
-* {doc}`sitemap`
+* [QuPath documentation](software/qupath/index)
 
 ```{toctree}
 :maxdepth: 1
@@ -26,7 +26,3 @@ This site is currently under construction, but here are some of the things we ho
 software/index
 contact-us
 ```
-
-## Core Software Toolboxes
-
-* [OIC Toolkit Documentation](https://vaioic.github.io/oic-toolkit/)

@@ -1,6 +1,3 @@
----
-orphan: true
----
 # QuPath
 
 ## What is QuPath?
@@ -11,9 +8,10 @@ been used for fluorescence and electron microscopy images.
 
 We recommend QuPath as a modern replacement for Fiji/ImageJ.
 
+### Sections
+
 ```{toctree}
 :maxdepth: 1
 
 installation
-segment-anything-extension
 ```

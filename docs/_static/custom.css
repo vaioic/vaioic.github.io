@@ -5,10 +5,10 @@
   --pst-color-secondary: #60abde;         /* Hyperlinks & accent elements */
   --pst-color-target: #e6f0fa;            /* Highlight background on code anchors */
   /* Main body text font family */
-  --pst-font-family-base: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --pst-font-family-base: "Open Sans", var(--pst-font-family-base-system);
 
   /* Headings font family */
-  --pst-font-family-heading: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /*--pst-font-family-heading: "Lora", var(--pst-font-family-base-system);*/
 
   --pst-color-accent: #28ac98 !important;
 }

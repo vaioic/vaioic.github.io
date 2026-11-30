@@ -1,3 +1,7 @@
+---
+orphan: true
+---
+
 # Segment anything extension
 
 [Segment Anything](https://segment-anything.metademolab.com/) is a promptable, generalist
