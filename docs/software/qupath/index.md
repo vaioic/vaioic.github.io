@@ -6,7 +6,8 @@
 analysis. The software was originally written to analyze pathology images, but has since
 been used for fluorescence and electron microscopy images.
 
-We recommend QuPath as a modern replacement for Fiji/ImageJ.
+We recommend QuPath as a modern replacement for Fiji/ImageJ, particularly for 2D image
+analysis, such as whole-slide images.
 
 ### Sections
 
