@@ -42,7 +42,9 @@ interface works, then discuss the various properties below.
 5. QuPath will process the tumor region we made previously and return the found cells as
    _detections_.
 
-   ```{important} Detections vs Annotations
+   ```{admonition} Detections vs Annotations
+   :class: important
+   
    QuPath treats **detections** and **annotations** differently. Detections are generated automatically by an algorithm and **cannot be edited by hand**. Annotations are regions you draw or define and can be edited directly.
    
    In QuPath's hierarchy, detections belong to the annotation they sit inside. If you delete a parent annotation, you also delete every detection inside it.
