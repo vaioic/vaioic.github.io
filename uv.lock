@@ -1214,6 +1214,18 @@ wheels = [
 ]
 
 [[package]]
+name = "sphinxcontrib-images"
+version = "1.0.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "requests" },
+    { name = "sphinx" },
+]
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/08/c5/402cce1cc18caff306effa09e77fdb3872289edc956a5c1bf53c03799b3b/sphinxcontrib_images-1.0.1-py3-none-any.whl", hash = "sha256:3cc9738dc15bacb3ab153b411a1b50dbfaa2535b49853ef3eae4d22adbbffa26", size = 119672, upload-time = "2025-06-07T22:42:48.954Z" },
+]
+
+[[package]]
 name = "sphinxcontrib-jsmath"
 version = "1.0.1"
 source = { registry = "https://pypi.org/simple" }
@@ -1391,10 +1403,12 @@ source = { virtual = "." }
 dependencies = [
     { name = "myst-nb" },
     { name = "myst-parser" },
+    { name = "pillow" },
     { name = "pydata-sphinx-theme" },
     { name = "sphinx" },
     { name = "sphinx-design" },
     { name = "sphinx-inline-tabs" },
+    { name = "sphinxcontrib-images" },
 ]
 
 [package.dev-dependencies]
@@ -1407,10 +1421,12 @@ dev = [
 requires-dist = [
     { name = "myst-nb", specifier = ">=1.4.0" },
     { name = "myst-parser", specifier = ">=5.1.0" },
+    { name = "pillow", specifier = ">=13.0.0" },
     { name = "pydata-sphinx-theme", specifier = ">=0.23.0" },
     { name = "sphinx", specifier = "<9.0" },
     { name = "sphinx-design", specifier = ">=0.7.0" },
     { name = "sphinx-inline-tabs", specifier = ">=2025.12.21.14" },
+    { name = "sphinxcontrib-images", specifier = ">=1.0.1" },
 ]
 
 [package.metadata.requires-dev]

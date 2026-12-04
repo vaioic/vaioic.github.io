@@ -40,6 +40,50 @@
    Then open your web browser and navigate to: ``http://localhost:8000``. Changes should
    be reflected automatically.
 
+### Adding/removing sidebars
+
+#### Right content bar
+
+To add or remove the right-hand content navigation bar, edit the
+``secondary_sidebar_itens`` property in ``html_theme_options`` in the
+``conf.py`` file:
+
+```python
+html_theme_options = {
+   ...,
+   "secondary_sidebar_items": {
+      "**": ["page-toc"],
+      "index": [],
+      "contact-us": [],
+   },
+}
+```
+
+#### Left sidebar
+
+To control the left primary sidebar, edit the
+``html_sidebars`` property in ``conf.py``:
+
+```python
+html_sidebars = {
+    "index": [],
+    "contact-us": [],
+}
+```
+
+### Support scripts
+
+All scripts are stored in the ``scripts/`` folder:
+
+* ``compress_web_images.py`` - Automatically convert images (e.g., PNG, TIFFs) to JPEG,
+  optimizing file size for the web
+  
+  Syntax:
+  ```bash
+  uv run python .\scripts\compress_web_images.py <input_dir> <output_dir>
+  ```
+
+
 #### Resources
 
 * [MyST parser](https://myst-parser.readthedocs.io/en/latest/index.html) -

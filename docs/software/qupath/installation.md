@@ -31,47 +31,47 @@
 ```{tab} macOS
 1. Open the downloaded installer. You will see a warning saying that the file cannot be opened (see image below). **DO NOT CLICK ON THE BLUE BUTTON**. Click on **Done**.
 
-   ![QuPath Installation Step 3](/_images/qupath/qupath_install_step_3.png)
+   ![macOS alert box warning that the file cannot be verified with the Done button circled in yellow](/_images/qupath/install/macos_install_step_1.png)
 
 2. Open **Settings** then find **Privacy & Security** on the left panel.
 
 3. Scroll down to the **Security** section. You should see a warning that the QuPath installer was blocked. Click on **Open Anyway**.
 
-   ![QuPath Installation Step 4](/_images/qupath/qupath_install_step_4.png)
+   ![macOS System Settings Privacy & Security window with Privacy & Security and the Open Anyway button for QuPath-v0.7.0-Mac-x64.pkg circled in yellow](/_images/qupath/install/macos_install_step_2_and_3.png)
 
 4. A popup should appear. Click on **Open Anyway**.
 
-   ![QuPath Installation Step 5](/_images/qupath/qupath_install_step_5.png)
+   ![macOS alert box warning that the file cannot be verified with the Open Anyway button circled in yellow](/_images/qupath/install/macos_install_step_4.png)
 
 5. The installation wizard should appear. Follow the installer prompts to finish installing QuPath.
 
-   ![QuPath Installation Step 6](/_images/qupath/qupath_install_step_6.png)
+   ![QuPath-0.7.0-x64 macOS installer Introduction screen with Continue button](/_images/qupath/install/macos_install_step_5a.png)
 
-   ![QuPath Installation Step 7](/_images/qupath/qupath_install_step_7.png)
+   ![QuPath-0.7.0-x64 macOS installer Installation Type screen showing 286.6 MB size on Macintosh HD and Install button](/_images/qupath/install/macos_install_step_5b.png)
 
-   ![QuPath Installation Step 8](/_images/qupath/qupath_install_step_8.png)
+   ![QuPath-0.7.0-x64 macOS installer Summary screen showing a green checkmark and The installation was successful message](/_images/qupath/install/macos_install_step_5c.png)
 
-6. Launch QuPath by searching for it using Finder (Cmd + Spacebar)
+6. Launch QuPath by searching for it using Finder (Cmd + Spacebar).
 
-   ![QuPath Installation Step 9](/_images/qupath/qupath_install_step_9.png)
+   ![macOS search overlay with "qupath" typed in and QuPath-0.7.0-x64 highlighted at the top](/_images/qupath/install/macos_install_step_6.png)
 ```
 
 ```{tab} Windows
 1. Run the downloaded `.msi` file.
   
-   ![QuPath Installation Step 1](/_images/qupath/qupath_windows_install_step1.png)
+   ![QuPath Setup Wizard welcome screen on Windows with Next button highlighted](/_images/qupath/install/windows_install_step_1.png)
 
 2. Follow the wizard prompts. We recommend keeping the default installation directory unless restricted by system admin policies.
 
-   ![QuPath Installation Step 2](/_images/qupath/qupath_windows_install_step2.png)
+   ![QuPath Setup Destination Folder screen showing default AppData Local path and Next button highlighted](/_images/qupath/install/windows_install_step_2.png)
 
 3. Finish installation.
 
-   ![QuPath Installation Step 3](/_images/qupath/qupath_windows_install_step3.png)
+   ![QuPath Setup Wizard showing installation screen with Finish button highlighted](/_images/qupath/install/windows_install_step_3.png)
 
 4. Launch **QuPath** from your Start Menu.
 
-   ![QuPath Installation Step 3](/_images/qupath/qupath_windows_install_step4.png)
+   ![Windows search menu with qupath-0.7.0 typed in and QuPath-0.7.0 App shown as the best match](/_images/qupath/install/windows_install_step_4.png)
 
 ```
 
@@ -91,32 +91,34 @@
 
 ```{dropdown} Stop popups when starting QuPath
 
-QuPath has a number of popups that appear on start up. If you want to stop them from
+Be default, QuPath displays three popups on starting up. If you want to stop them from
 appearing each time:
 
-1. In the first popup, check the box that says **Don't show this again (always
+1. In the first popup (QuPath license notice), **check Don't show this again (always
    accept)**.
    
-   ![QuPath auto-accept popup](/_images/qupath/qupath_install_step_10.png)
+   ![QuPath Notice license dialog with the Don't show this again checkbox checked and circled in yellow](/_images/qupath/install/tip_popup_1.png)
 
-2. In the second popup, uncheck the box that says **Show this on startup** (bottom left)
+2. In the second popup (Welcome to QuPath), **uncheck Show this on startup** box on the bottom that says  (bottom left).
 
-   ![QuPath auto-accept popup](/_images/qupath/qupath_install_step_11.png)
+   ![Welcome to QuPath v0.7.0 dialog with the Show this on startup checkbox unchecked and circled in yellow](/_images/qupath/install/tip_popup_2.png)
 
-3. Finally, uncheck the box that says **Remind me next time**.
+3. Finally, in the third popup (Extensions prompt) **uncheck Remind me next time**.
    
-   ![QuPath do not remind](/_images/qupath/qupath_install_step_12.png)
+   ![QuPath Extensions prompt asking to open Extension Manager with the Remind me next time checkbox unchecked and circled in yellow](/_images/qupath/install/tip_popup_3.png)
 ```
 
 ```{dropdown} Configuring Memory (RAM) Allocation
 
 For large slide analysis or heavy pixel classification tasks, you may need to increase QuPath's allocated memory:
 
-1. Launch **QuPath**.
-2. Go to **Edit** &rarr; **Preferences** in the main menu bar to open the Preferences panel.
-3. Go to **General**, then adjust the **Set max memory** setting:
-   * Set this to approximately **75% of your total system RAM** (e.g., set to `12000` MB if your PC has 16 GB RAM).
-4. Close the panel. Then restart QuPath for changes to take effect.
+1. In QuPath, go to **Edit** &rarr; **Preferences** in the main menu bar to open the Preferences panel.
+2. Go to **General**, then adjust the **Set max memory** setting. Set this to approximately **75% of your total system RAM** (e.g., set to `12000` MB if your PC has 16 GB RAM).
+   
+   ![QuPath Preferences General tab with a yellow arrow pointing to Set max memory](/_images/qupath/install/tips_memory.png)
+  
+3. Close the panel. 
+4. Restart QuPath for changes to take effect.
 
-  ![QuPath set memory](/_images/qupath/qupath_tips_1.png)
+  
 ```
